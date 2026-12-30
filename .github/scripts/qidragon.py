@@ -179,7 +179,6 @@ def draw(days):
 text{{font-family:'Segoe UI',system-ui,-apple-system,Arial,sans-serif;fill:{INK}}}
 .big{{font-size:104px;font-weight:700;letter-spacing:-4px}}
 .c{{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:14px;letter-spacing:3px;fill:#c9c9d1}}
-.s{{font-size:13px;fill:#8b8b94}}
 .flow{{animation:flow 1.6s linear infinite}}@keyframes flow{{to{{stroke-dashoffset:-60}}}}
 .float{{animation:float 3.5s ease-in-out infinite alternate}}@keyframes float{{from{{transform:translateY(4px)}}to{{transform:translateY(-6px)}}}}
 .sway{{animation:sway 2.5s ease-in-out infinite alternate}}@keyframes sway{{to{{transform:translateY(6px)}}}}
@@ -201,8 +200,6 @@ text{{font-family:'Segoe UI',system-ui,-apple-system,Arial,sans-serif;fill:{INK}
 <g transform="translate({C} {spine(1)[1]:.0f}) scale(1.15)"><g class="float">{head_front()}</g></g>
 {embers}
 </g>
-<text class="c" x="40" y="48">THE QI DRAGON</text>
-<text class="s" x="40" y="70">Its body is every day since {date(0):%B %Y}. It turns gold for the streak.</text>
 <text class="big" x="40" y="632">{total:,}</text><text class="c" x="44" y="658">CONTRIBUTIONS</text>
 <text class="big" x="960" y="632" text-anchor="end" style="fill:url(#num)">{length}</text>
 <text class="c" x="958" y="658" text-anchor="end">DAY STREAK, {span.upper()}</text>
